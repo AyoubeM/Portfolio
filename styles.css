@@ -258,13 +258,16 @@ section:nth-of-type(even) {
 .hero {
     flex-direction: row;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
+    text-align: center;
+    padding-top: 9rem;
+    padding-bottom: 5rem;
     gap: 4rem;
 }
 
 .hero-content {
     flex: 1;
-    max-width: 550px;
+    max-width: 700px;
 }
 
 .hero-overline {
@@ -297,6 +300,7 @@ section:nth-of-type(even) {
 .hero-decoration {
     display: flex;
     align-items: flex-end;
+    justify-content: center;
     gap: 4px;
     height: 30px;
     margin-bottom: 2.5rem;
@@ -316,6 +320,7 @@ section:nth-of-type(even) {
 
 .hero-actions {
     display: flex;
+    justify-content: center;
     gap: 1rem;
 }
 
@@ -946,7 +951,7 @@ footer p {
 }
 
 .pn-list li::before {
-    content: '—';
+    content: '•';
     position: absolute;
     left: 0;
     color: #6366f1;
